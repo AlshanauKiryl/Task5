@@ -111,7 +111,6 @@ all_top_actors.show(truncate=False)
 city_df = dfs['city']
 customer_df = dfs['customer']
 
-# Assuming that 'address_id' is the foreign key to 'city_id' in the customer table
 customer_with_city = customer_df.join(dfs['address'], 'address_id') \
     .join(city_df, 'city_id')
 
